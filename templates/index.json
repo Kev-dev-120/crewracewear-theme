@@ -53,7 +53,7 @@
           "settings": {
             "image": "shopify://shop_images/F4101858.jpg",
             "title": "TIE-DYE",
-            "url": ""
+            "url": "shopify://collections/tye-die"
           }
         },
         "tile_TQkgVC": {
@@ -195,6 +195,24 @@
         "ai_gen_block_d022111_G8P6Dm"
       ],
       "settings": {}
+    },
+    "17961501862a5bf1e9": {
+      "type": "apps",
+      "blocks": {
+        "govx_id_discounts_govx_id_button_qbQBL4": {
+          "type": "shopify://apps/govx-id-discounts/blocks/govx-id-button/2b41cbab-a2d3-48ab-85b4-09f16dcc4bf0",
+          "settings": {
+            "cta_prompt": "Discount available for Military, First Responders, Medical Workers and Teachers"
+          }
+        }
+      },
+      "block_order": [
+        "govx_id_discounts_govx_id_button_qbQBL4"
+      ],
+      "settings": {
+        "heading": "",
+        "anchor_id": ""
+      }
     }
   },
   "order": [
@@ -204,6 +222,7 @@
     "categories",
     "featured",
     "story",
-    "17853876063e078c8b"
+    "17853876063e078c8b",
+    "17961501862a5bf1e9"
   ]
 }
