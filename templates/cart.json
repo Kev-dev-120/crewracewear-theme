@@ -15,18 +15,6 @@
     },
     "179614994274a7f1a2": {
       "type": "apps",
-      "blocks": {
-        "govx_id_discounts_govx_id_button_WXfYPz": {
-          "type": "shopify://apps/govx-id-discounts/blocks/govx-id-button/2b41cbab-a2d3-48ab-85b4-09f16dcc4bf0",
-          "settings": {
-            "cta_prompt": "Discount available for Military, First Responders, Medical Workers and Teachers",
-            "max_width": 0
-          }
-        }
-      },
-      "block_order": [
-        "govx_id_discounts_govx_id_button_WXfYPz"
-      ],
       "settings": {
         "heading": "",
         "anchor_id": ""
