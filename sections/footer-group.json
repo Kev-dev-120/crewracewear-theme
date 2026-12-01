@@ -11,6 +11,24 @@
   "type": "footer",
   "name": "Footer",
   "sections": {
+    "1796150324e4f385b0": {
+      "type": "apps",
+      "blocks": {
+        "govx_id_discounts_govx_id_button_aLawwY": {
+          "type": "shopify://apps/govx-id-discounts/blocks/govx-id-button/2b41cbab-a2d3-48ab-85b4-09f16dcc4bf0",
+          "settings": {
+            "cta_prompt": "Discount available for Military, First Responders, Medical Workers and Teachers"
+          }
+        }
+      },
+      "block_order": [
+        "govx_id_discounts_govx_id_button_aLawwY"
+      ],
+      "settings": {
+        "heading": "",
+        "anchor_id": ""
+      }
+    },
     "newsletter": {
       "type": "newsletter",
       "settings": {
@@ -41,6 +59,7 @@
     }
   },
   "order": [
+    "1796150324e4f385b0",
     "newsletter",
     "footer",
     "made_to_order_notice"
