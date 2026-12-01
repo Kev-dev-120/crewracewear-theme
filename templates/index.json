@@ -48,6 +48,14 @@
             "url": "shopify://collections/youth"
           }
         },
+        "tile_gxBYm9": {
+          "type": "tile",
+          "settings": {
+            "image": "shopify://shop_images/F4101858.jpg",
+            "title": "TIE-DYE",
+            "url": ""
+          }
+        },
         "tile_TQkgVC": {
           "type": "tile",
           "settings": {
@@ -83,6 +91,7 @@
       },
       "block_order": [
         "tile_tW9ede",
+        "tile_gxBYm9",
         "tile_TQkgVC",
         "strike",
         "surge",
